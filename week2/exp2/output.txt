@@ -1,0 +1,30 @@
+Parent Process ID: 14535
+Child Process ID: 14536
+Child lists directory contents:
+total 36
+-rw-rw-rw- 1 codespace codespace    24 Dec 29 13:07 example.txt
+-rwxrwxrwx 1 codespace codespace 16760 Dec 29 13:18 exp2
+-rw-rw-rw- 1 codespace codespace  2792 Dec 29 13:18 exp2.c
+-rw-rw-rw- 1 codespace codespace    81 Dec 29 13:22 output.txt
+-rw-r--r-- 1 codespace codespace    27 Dec 29 13:18 testfile.txt
+Child exited with status: 0
+
+Checking example.txt using stat:
+File exists
+File permissions: rw-rw-rw-
+File size: 24 bytes
+
+Directory contents:
+output.txt
+.
+exp2
+example.txt
+exp2.c
+testfile.txt
+..
+
+Creating testfile.txt:
+Data written successfully
+File closed successfully
+
+Program completed successfully.

@@ -1,0 +1,13 @@
+# exp 2
+![output](images/2-1.png)
+![output](images/2-2.png)
+![output](images/2-3.png)
+![output](images/2-4.png)
+![output](images/2-5.png)
+![output](images/2-6.png)
+![output](images/exp2.c-1.png)
+![output](images/exp2.c-2.png)
+![output](images/exp2.c-3.png)
+![output](images/exp2.c-4.png)
+![output](images/exp2.c-5.png)
+![output](images/exp2.c-6.png)
